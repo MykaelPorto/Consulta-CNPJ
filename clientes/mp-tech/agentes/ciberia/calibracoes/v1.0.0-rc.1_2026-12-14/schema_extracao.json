@@ -1,0 +1,64 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://cajueiro.app/schemas/calibration/schema_extracao.json",
+    "title": "Extração de uma fonte",
+    "description": "Saída da coleta de uma fonte: os chunks com os metadados do Framework (fonte, página, seção, tipo, nível) e o que não deu para coletar. PROVISÓRIO: troque pelo schema do Framework sem mudar os nomes dos campos, que são os da tabela calibration_chunks e do relatório de pendências da coleta.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["chunks"],
+    "properties": {
+        "chunks": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/chunk" }
+        },
+        "pending": {
+            "description": "O que não foi coletado, cada item com o motivo. Alimenta a regra dos 30% do escopo.",
+            "type": "array",
+            "items": { "$ref": "#/$defs/pendente" }
+        }
+    },
+    "$defs": {
+        "chunk": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "page", "section", "type", "level", "text"],
+            "properties": {
+                "source": {
+                    "description": "Nome da fonte (o arquivo ou a URL).",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "page": {
+                    "description": "Número da página; 1 quando a fonte não tem páginas.",
+                    "type": "integer",
+                    "minimum": 1
+                },
+                "section": {
+                    "description": "Título da seção onde o texto está; antes do primeiro título, o nome da fonte.",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "type": {
+                    "description": "Espelha o enum CalibrationChunkType.",
+                    "enum": ["texto", "lista", "tabela"]
+                },
+                "level": {
+                    "description": "Profundidade do título: 1 capítulo, 2 seção, 3 subseção; 0 para texto sem título.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 6
+                },
+                "text": { "type": "string", "minLength": 1 }
+            }
+        },
+        "pendente": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "reason"],
+            "properties": {
+                "source": { "type": "string", "minLength": 1 },
+                "reason": { "type": "string", "minLength": 1 }
+            }
+        }
+    }
+}

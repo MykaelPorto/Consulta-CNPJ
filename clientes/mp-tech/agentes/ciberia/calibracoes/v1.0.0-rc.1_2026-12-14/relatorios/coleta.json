@@ -1,0 +1,34 @@
+{
+    "fontes": [
+        {
+            "id": 2,
+            "name": "Regras_de_Negocio_Agente_Vendas_PetViva.pdf",
+            "type": "pdf"
+        }
+    ],
+    "coleta": {
+        "scope": 1,
+        "chunks": 59,
+        "pending": [],
+        "prompts": [
+            {
+                "base": "coleta_pdf_parser.md",
+                "source": "Regras_de_Negocio_Agente_Vendas_PetViva.pdf"
+            }
+        ],
+        "sources": [
+            {
+                "type": "pdf",
+                "chunks": 59,
+                "source": "Regras_de_Negocio_Agente_Vendas_PetViva.pdf",
+                "pending": 0
+            }
+        ]
+    },
+    "indexacao": {
+        "model": "fake/demo",
+        "chunks": 59,
+        "namespace": "mp/ciberia/1.0.0-rc.1",
+        "duplicates": 0
+    }
+}

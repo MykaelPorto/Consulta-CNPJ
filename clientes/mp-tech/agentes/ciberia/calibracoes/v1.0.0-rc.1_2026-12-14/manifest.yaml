@@ -1,0 +1,45 @@
+agente:
+  slug: ciberia
+  nome: ciberIA
+  dominio: null
+versao: 1.0.0-rc.1
+base: null
+autor: 'Mykael Porto'
+modelo_llm: 'demonstracao (sem IA)'
+modelo_llm_padrao: 'demonstracao (sem IA)'
+modelo_embeddings: fake/demo
+prompts:
+  analise_regras_negocio.md:
+    versao: '1.1'
+    hash: f23c5f161d936410cd1bfdef4c336517b8c9885bc937f8a98543db8506b9b65e
+  coleta_conteudo_base.md:
+    versao: provisorio-1
+    hash: f9e66f57a0c9a6797bbca3667df88a34d651a7706dd7566ec238d466c9353cc9
+  coleta_pdf_parser.md:
+    versao: provisorio-1
+    hash: 165119b151a18d3e969a70f9f0974f2252884a0a6a82bcc5c928c99df5cf8a96
+  coleta_web_mcp.md:
+    versao: provisorio-1
+    hash: 79ac41bf5dee3e090eeb9e50f88415932b906f5e829539e3b130b005c9ddc317
+  gerar_padrao.md:
+    versao: '1.0'
+    hash: 3171cdf9cc500ff808b8236c80c3c407dccef4cc4c91e5e325a8292f275258de
+  regenerar_itens.md:
+    versao: null
+    hash: a9e2a13283bd7f576565ee9c8ab3bcec2d5d3b384bf7fa8db69a6070dabfbdd7
+parametros:
+  chunk_tokens: 600
+  limite_pendencias_percentual: 30
+arquivos:
+  CHANGELOG.md: b64350f13cdbb2e684996546c6fc11cef6244810570a1abb2cc6eb47e1e59e7b
+  chunks/chunks.jsonl: 3ee40b3d0a853de2f0ac79509a8165f4cc3b282a104f09ce344eba28e0dd81b0
+  conhecimento/chunks.jsonl: 5bb209043461c5ea44d588c9d4464666deaa4ab2e69db252203c48d77a04a80b
+  few_shots.jsonl: 22c09d0e3fe4a581c296a074954904f00ed9c4e9e2f9751030f15779cbaf55f0
+  guardrails.yaml: 69ce1ca92f10222957798b2f285b98d1d1f61b31df9172d7e13e7af4ca731bad
+  mapa_regras.json: 0e9f60e41a47a3e8c49f96644c1c940e2e1ae57ad319e4314cd7014064ab227c
+  matriz_handoff.yaml: fdccfb20234def61dbc727361d5ece56c6a150775b602839da4b5a251bcb835b
+  prompt_coleta.md: 83f24aa9fc7b358226d61f814974e208b24f4b7cd46d764a2a66dba8edbec935
+  prompt_sistema.md: c439caef2af461b43c73a30afc8d8832fefb315e5f134c1f31eeb25b087a52bb
+  relatorios/coleta.json: e218070f688b8a2020607e2b7e1b5e2d38cd7dc5eb2de6e152e558538b10b29d
+  relatorios/viabilidade.json: 9e61ae2f615e2ab8b29f9eedb6c227a793449424c013a893aad28ddbd380d7aa
+  schema_extracao.json: 9c16eb5437532b638bfd19eaee9bcb6e7bfeea491ca7a60b30ef0718cc1638b6

@@ -1,0 +1,6 @@
+handoff:
+  -
+    gatilho: 'o cliente pede para falar com uma pessoa'
+    acao: 'transferir a conversa'
+    sla: a_definir
+    contexto: 'o resumo da conversa'
